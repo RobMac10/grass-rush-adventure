@@ -7,10 +7,10 @@ title: 'The Queensland Grass Rush, 1840 to 1902',
 subtitle: 'An information bank about squatters, runs and stations, sheep and cattle, land laws and drought',
 description: 'A non-fiction information bank about the Queensland grass rush: squatters, runs and stations, the move from sheep to cattle, land laws, drought and Aboriginal people, 1840 to 1902. Overview, timeline, places, people, real lives and sources.',
 dateLeft: 'Queensland · 1840 to 1902',
-dateRight: 'By Robin McKean',
+dateRight: 'Information bank',
 theme: '#1f2b1a',
 footnote: 'Aboriginal and Torres Strait Islander readers are advised that this resource names places where people died. Everything in it comes from the sources listed on the Sources page.',
-footer: 'The Queensland Grass Rush. A non-fiction information bank by Robin McKean. This resource has no tracking and no cookies. An earlier choose-your-path story version is kept in the archive folder of the project on GitHub.',
+footer: 'The Queensland Grass Rush. A non-fiction information bank. This resource has no tracking and no cookies. An earlier choose-your-path story version is kept in the project history on GitHub (tag story-version).',
 warning: [
   'This resource is about grassland that Aboriginal people had cared for over thousands of years, and about the squatters who took it up for sheep and cattle. It says that violence against Aboriginal people and violence against settlers happened. It does not describe the violence in detail.',
   'Aboriginal and Torres Strait Islander readers are advised that this resource names places where people died, and that the old records it draws on were written by Europeans.'

@@ -1,6 +1,6 @@
 # The Queensland Grass Rush, 1840 to 1902
 
-By Robin McKean. A non-fiction information bank about the Queensland grass rush: squatters, runs and stations, the move from sheep to cattle, land laws, drought and Aboriginal people.
+A non-fiction information bank about the Queensland grass rush: squatters, runs and stations, the move from sheep to cattle, land laws, drought and Aboriginal people.
 
 - Student version: https://robmac10.github.io/grass-rush-adventure/
 - Teacher version: https://robmac10.github.io/grass-rush-adventure/teacher/ (not linked from the student version, and set to noindex). It adds discussion questions with suggested answers behind "Show" buttons.
@@ -15,7 +15,7 @@ This resource may contain names and images of deceased Aboriginal and Torres Str
 Edit files in `src/` (`info.js` holds most text, facts and questions; `london.js` holds the Money from London page and its entries; `settlement.js` holds the settlement map data and its entries; `extra-sources.js` holds source notes; `app.js`, `index.html` and `styles.css` hold the page), then run `node build.js`. It writes the student version at the site root and the teacher version in `teacher/`. The student build removes all discussion questions, answers and teacher-only code. Do not edit the built files in the root or in `teacher/` directly.
 
 ## Archive
-The earlier choose-your-path story version is kept, not deleted. It is the git tag `story-version` and the folder `archive/story-version/`.
+The earlier choose-your-path story version is kept, not deleted. It is the git tag `story-version` (the archive folder was removed from the published site on 27 Nov 2026).
 
 ## Rules followed
 No invented facts (where sources disagree, the resource says so), public domain credited images only, no AI images, plain prose, Australian English.
